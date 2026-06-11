@@ -19,8 +19,8 @@ In an attempt to push the model's accuracy further, I engineered a **24-hour his
 This iteration serves as a documented case study in **Covariate Shift and Overfitting**. The model became over-reliant on the engineered historical blueprint and failed to generalize to live meteorological and temporal changes. For the final hackathon submission, this feature was successfully purged to restore the generalized 89.56% architecture.
 
 ## Tech Stack
-
-- **Algorithm:** LightGBM Regressor (Leaf-wise Gradient Boosting)
-- **Data Manipulation:** Pandas, NumPy
-- **Validation Strategy:** TimeSeriesSplit & K-Fold Ensembling
-- **Feature Engineering:** Cyclical Sine/Cosine wave encoding, Spatial Target Encoding.
+* **Algorithm:** LightGBM Regressor (Leaf-wise Gradient Boosting)
+* **Data Manipulation:** Pandas, NumPy
+* **Data Visualization (EDA & Diagnostics):** Matplotlib, Seaborn
+* **Validation Strategy:** TimeSeriesSplit & K-Fold Ensembling
+* **Feature Engineering:** Cyclical Sine/Cosine wave encoding, Spatial Target Encoding.
